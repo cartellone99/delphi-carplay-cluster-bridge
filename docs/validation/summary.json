@@ -1,0 +1,58 @@
+{
+  "scope": "RGI only; cockpit video work deferred",
+  "plannedRelease": "v1.0",
+  "distributionReady": false,
+  "offlineChecks": {
+    "rgiCSuites": 7,
+    "chainChecks": 1705,
+    "robustnessChecks": 107,
+    "identifyReadinessChecks": 18,
+    "hmiFreshnessChecks": 12,
+    "nodePassed": 102,
+    "nodeSkipped": 1,
+    "nodeFailed": 0,
+    "hmiModel": "pass",
+    "hmiCompileAgainstFirmware": "pass",
+    "compiledHmiClasses": 11,
+    "rgiOnlyController": 10034,
+    "rgiOnlyProcessWithFakeOS": 26,
+    "settingsAndGuidanceReader": 24,
+    "relayRearm": 6,
+    "rgiOnlyHmiCompileAgainstFirmware": "pass"
+  },
+  "blockingChecks": [
+    {
+      "id": "rgi_only_native_lifecycle",
+      "status": "source_and_host_tests_passed_native_build_and_launch_not_validated",
+      "detail": "Standalone sender and isolated HMI profile implemented. Need native SDK/ELF build, verified launch and bench tests."
+    },
+    {
+      "id": "mib_settings_visible_menu",
+      "status": "not_implemented",
+      "detail": "Settings controller and storage implemented; actual MIB view/event binding remains to be implemented."
+    },
+    {
+      "id": "arm_qnx_runtime",
+      "status": "not_validated",
+      "detail": "No complete ARM/QNX payload build/load test performed in this review."
+    },
+    {
+      "id": "real_phone_guidance",
+      "status": "not_validated",
+      "detail": "Need real Identify acceptance, 0x5200 send, 0x5201/0x5202/0x5204 receipt, NavBAP display and reconnection/error tests on a bench."
+    }
+  ],
+  "excludedClaims": [
+    "No guarantee of absence of serious defects",
+    "No installation or vehicle validation",
+    "No completed GitHub release"
+  ],
+  "settings": {
+    "location": "MIB / App-Connect",
+    "label": "Indicazioni CarPlay nel quadro",
+    "defaultEnabled": false,
+    "persistent": true,
+    "backendTested": true,
+    "visibleMenuBindingImplemented": false
+  }
+}

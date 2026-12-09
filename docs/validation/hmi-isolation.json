@@ -1,0 +1,52 @@
+{
+  "compiledAgainstLocalFirmware": true,
+  "sourceTarget": "1.3",
+  "classes": [
+    {
+      "class": "mst2/eu/cluster/Guard.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/LaneData.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/Maneuver.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/Publisher$1.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/Publisher.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/RgiOnlyActivator.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/RgiOnlyStateReader.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/RgiSettings.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/RgiSettingsMenu.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/Snapshot.class",
+      "major": 47
+    },
+    {
+      "class": "mst2/eu/cluster/Stage.class",
+      "major": 47
+    }
+  ],
+  "legacyReaderAndMapOwnerExcluded": true,
+  "videoPathAndAirPlaySymbolsAbsent": true
+}

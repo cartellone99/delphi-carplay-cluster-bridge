@@ -1,0 +1,947 @@
+{
+  "candidate": "v1.0-rc.1",
+  "scope": "Source archive only; not an installation payload",
+  "selfExcluded": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 54,
+      "sha256": "4d9986642cb97ad28061b7fca4fff0d4b96eb39e09f8660da421c92f98dc05a5"
+    },
+    {
+      "path": ".github/workflows/test.yml",
+      "bytes": 1576,
+      "sha256": "9b40a4845db685d2afacf50243e78c0a930072495b7b934711de2855cb0c8447"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 139,
+      "sha256": "67c05494e75bca3c45813b2427f3d26805df15bccae54d6439f7efede878ea09"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 888,
+      "sha256": "bef487a9592ae22fe96b88e2cd3e7b22c1df71ca605797ed670b0c3705e80e8a"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 686,
+      "sha256": "de27cb3f213a404cdd77f2e9155e566fe288f865486f45b771fdc8ada38adaa2"
+    },
+    {
+      "path": "docs/AENDERUNGEN.md",
+      "bytes": 29913,
+      "sha256": "0bc897bd6f19abb5b1ebd4f025f9e8a0fd103bc1df27df4d95d5335bba874724"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 10264,
+      "sha256": "7c5904f836ca5b5c26c6b83cf3ad0e5a3da94e9f28be4cfb5abaa560c38bf96b"
+    },
+    {
+      "path": "docs/BILDQUALITAET.md",
+      "bytes": 38140,
+      "sha256": "35eec9d3324f4d287778b1473f28d634eea63ea1e28f4406d2e7a4319114b81e"
+    },
+    {
+      "path": "docs/DIAGNOSE.md",
+      "bytes": 37294,
+      "sha256": "6c1cc7b749f27d9700fefe7842edb228e8314c75f1fb29d3beb8b06dfccc9dfa"
+    },
+    {
+      "path": "docs/FAHRZEUGTESTS.md",
+      "bytes": 79243,
+      "sha256": "eb4c312ae658b575c3291238e3776933a915e6c323c58ee0555d7fd9650d196e"
+    },
+    {
+      "path": "docs/FIRMWARE-ABGLEICH.md",
+      "bytes": 15426,
+      "sha256": "12cf75c1b99192d3a18937efa2a4d60ddf18a4bcbc96f686208a9e8edc4372c4"
+    },
+    {
+      "path": "docs/INTEGRITAET.md",
+      "bytes": 9119,
+      "sha256": "a99ccba2e10cda986020dd49bf0f2260a95f026b2c7167512387c8200c65cea1"
+    },
+    {
+      "path": "docs/MITSCHNITT.md",
+      "bytes": 11338,
+      "sha256": "b0e36c8fbeb076e946974a677bd098af3431f033227c93132db540cd499e7504"
+    },
+    {
+      "path": "docs/QUELLEN.md",
+      "bytes": 11076,
+      "sha256": "604470450ce7fa257340527156ff75d5c50f479e8114a608fd5074274bfcee0c"
+    },
+    {
+      "path": "docs/RGI_ONLY.md",
+      "bytes": 3098,
+      "sha256": "64b04e17f7a32f0cbcf1f1aa74f1c247496a4cf99be7e20462adbc71046c3eba"
+    },
+    {
+      "path": "docs/SCHUTZ.md",
+      "bytes": 29358,
+      "sha256": "76e76d5036e5ecf3aabee42399288c737fe68ed9ab05d775d614a8c85b058ea7"
+    },
+    {
+      "path": "docs/TESTEN.md",
+      "bytes": 17737,
+      "sha256": "e6a2fa10fbec287177b419b38ceb03e62bb19adab13c1bcacfc3a432e4150cdd"
+    },
+    {
+      "path": "docs/upstream/CHANGELOG.beta18.md",
+      "bytes": 49001,
+      "sha256": "9727bfe0c01ab935e06d3c70c98503491e7fe30a7a6273fa58df2c2c0041c9fb"
+    },
+    {
+      "path": "docs/upstream/NOTICE.beta18",
+      "bytes": 608,
+      "sha256": "8b04ba7cbd6a7ce10c19b71f5b322638da5cc439362ef3d03645e7b803f9636c"
+    },
+    {
+      "path": "docs/upstream/README.beta18.md",
+      "bytes": 32415,
+      "sha256": "35f240738e984f144e359bc278a36f17bd744efd84d4a8d452d80c6c5de0d152"
+    },
+    {
+      "path": "docs/validation/hmi-isolation.json",
+      "bytes": 1079,
+      "sha256": "ddfce961e3115237e8633717e64d2a11b4ef29ee17ff962aeca5ded0f3b98fff"
+    },
+    {
+      "path": "docs/validation/packaged-source-checks.json",
+      "bytes": 690,
+      "sha256": "8449f91e751917521b822d27e5106920c82fc119090e793fbf4817f5139140e2"
+    },
+    {
+      "path": "docs/validation/rgi_only_controller_tests.txt",
+      "bytes": 46,
+      "sha256": "79b6704db4000157c1791dc5b2959c667db97d3d12c71c5b1caec23ffc1f22c8"
+    },
+    {
+      "path": "docs/validation/rgi_only_identify_regression.txt",
+      "bytes": 42,
+      "sha256": "a10c38c6a2f220d0e111ea1a7fbe8cf7266c146668ff18b3b20d3504a829d135"
+    },
+    {
+      "path": "docs/validation/rgi_only_process_tests.txt",
+      "bytes": 60,
+      "sha256": "130777066ebcb8c01cd1fa0165a8f35976a7d223c5b02d2115448d8f7fbcc043"
+    },
+    {
+      "path": "docs/validation/rgi_only_relay_fixed.txt",
+      "bytes": 38,
+      "sha256": "712d52b27853045161a2ab4ccb27205ed6ae1520c0d2aa2d6408a962cc562171"
+    },
+    {
+      "path": "docs/validation/rgi_only_settings_tests.txt",
+      "bytes": 47,
+      "sha256": "4a36d1288e03eed4d90b39b25179aeb4d84d4a0f0bcc6eba8df56e4fd737b100"
+    },
+    {
+      "path": "docs/validation/summary.json",
+      "bytes": 1899,
+      "sha256": "2708e558ece1e76a10ea6a1c2ae2fbbf1ce9d01d469fa58239201488e0d7564a"
+    },
+    {
+      "path": "docs/VIDEOPROFIL.md",
+      "bytes": 19914,
+      "sha256": "8cc36f0312db198e394b47cd6e8f36889a42c51b604cb3fa978698f63371ef27"
+    },
+    {
+      "path": "GITHUB_RELEASE.md",
+      "bytes": 1237,
+      "sha256": "ce0102f10497d85b6f70703b3cf187dd4a83d62eb95ab99ff612ae89094afed9"
+    },
+    {
+      "path": "hmi/build-rgi-only.ps1",
+      "bytes": 1097,
+      "sha256": "6486637cb5413b99a010073fcde945d71340c916f6d22bd8323e0e9514250074"
+    },
+    {
+      "path": "hmi/build.ps1",
+      "bytes": 917,
+      "sha256": "6d22d26dcce17ab932cb5813c6c35470fb5980509a9c48baf7d58d0deb848c67"
+    },
+    {
+      "path": "hmi/build.sh",
+      "bytes": 1003,
+      "sha256": "63f95777d92244f24032bde6bb2a188d82a721d8198ae31c0be2405b3f464617"
+    },
+    {
+      "path": "hmi/manifest-rgi-only.mf",
+      "bytes": 203,
+      "sha256": "f023fbc7b227805ce223fffae06b3be0b7f5e7508b2cd6c1d6f8258fbe13a960"
+    },
+    {
+      "path": "hmi/manifest.mf",
+      "bytes": 174,
+      "sha256": "e5e1259666a24ed52a731fa0ccc134b2367aebb6076bdaa42c37c9a6ba8295ca"
+    },
+    {
+      "path": "hmi/README.md",
+      "bytes": 1760,
+      "sha256": "9c9ce950b30050e239a2706a10636a829a3a3efd04962da3159e47b8665fef83"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/Activator.java",
+      "bytes": 811,
+      "sha256": "14ceef2a706b648a0a8157e4cb5a8a16c92a5bea811a3a106e3e7d05eeec66b4"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/Guard.java",
+      "bytes": 4050,
+      "sha256": "113e683f036b4fda96a5248706ac143d201729ab6d324f4c4e3d6d358e94adba"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/KombiMapOwner.java",
+      "bytes": 2061,
+      "sha256": "94eed499364ac7aa0f530132f6afedacc7a8c0e6e0e13eefdb39c0f2a997eac9"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/LaneData.java",
+      "bytes": 1890,
+      "sha256": "da1fab76398de1105b828b7175039d8a82b8854e72dc414db2502adc200ab187"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/Maneuver.java",
+      "bytes": 2044,
+      "sha256": "b223068cfcad915cc466b55a4cc0edb3e881e263ad78e9462b447150773bcf37"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/Publisher.java",
+      "bytes": 2178,
+      "sha256": "d5a3e7291fdf66e31e042b944dd87068ec3c5e97426a9a4849f2f021c107c3b2"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/RgiOnlyActivator.java",
+      "bytes": 516,
+      "sha256": "1a0262c9e8eb0faab85fde930b9a9d3425d165bb7973a05ee22f068032b85c33"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/RgiOnlyStateReader.java",
+      "bytes": 2570,
+      "sha256": "6f4d48a21e7d11980f37534e7c1b311bf487355d26b158ab16f5effcdc98e449"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/RgiSettings.java",
+      "bytes": 1182,
+      "sha256": "2c2ba6c823bd98edc796287be3f7586ef0972ed86a7060a74fcad4d963505674"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/RgiSettingsMenu.java",
+      "bytes": 601,
+      "sha256": "b8b51259ce62f18d9ed310d87b5b75675011e7df49092cc8f5b2ba9179fe86fa"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/Snapshot.java",
+      "bytes": 3238,
+      "sha256": "3c86018d8e4b803bef43e1b9f06bc86bc5213b07befdcf1a01d441d2c1f24666"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/Stage.java",
+      "bytes": 3524,
+      "sha256": "b19bfdee5d542ee7aa6f07835e613c5c9f827649b7c8609684184a232597079a"
+    },
+    {
+      "path": "hmi/src/mst2/eu/cluster/StateReader.java",
+      "bytes": 5526,
+      "sha256": "e60883fcd82ae54181525b1f3844ba3b8d1f56610436ba02b905fc34aa5b35b7"
+    },
+    {
+      "path": "hmi/test.ps1",
+      "bytes": 1029,
+      "sha256": "85ca500bf53dd5060e06a94fb9f65d12ce7cf1a18bfdd5cefc0150c86e03a516"
+    },
+    {
+      "path": "hmi/test.sh",
+      "bytes": 1036,
+      "sha256": "062a78891b9de3919a0c2d898637c031ece3567a043081ebb898d766c6d61b0f"
+    },
+    {
+      "path": "hmi/test/de/vw/mib/asl/api/navbap/INavLaneGuidanceDataNavBap.java",
+      "bytes": 262,
+      "sha256": "6c50fdc38319fea717cb6dc3ccb5b739e546d4e94e7b93f6752c943d85ac1c06"
+    },
+    {
+      "path": "hmi/test/mst2/eu/cluster/Check.java",
+      "bytes": 2469,
+      "sha256": "3cb9075b25ba89d7ce84ab19d0d5122b2212a3655d12bfeadc5ba93324890cf0"
+    },
+    {
+      "path": "installer/install.sh",
+      "bytes": 22944,
+      "sha256": "9719111cf9d2296fbb6dd5bd817c99ac1086edd37e537f201dcbf63688df81b3"
+    },
+    {
+      "path": "installer/tools.sh",
+      "bytes": 10254,
+      "sha256": "9cc3a442163c52efa04fbb9ff2afd82af7b9cd8d77cc7d0635b6ed0e22220b28"
+    },
+    {
+      "path": "installer/uninstall.sh",
+      "bytes": 14714,
+      "sha256": "cb74279cb4dfffbfb0ea5c9843968321d187f433c4af317a2e337d31e00e3345"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1153,
+      "sha256": "f357d4fcab23493c16cce1d79217672b731c3812108ada7ef794d35d7e9b1d92"
+    },
+    {
+      "path": "native/delphi-qnx/build-rgi-only.sh",
+      "bytes": 1284,
+      "sha256": "0f7b51ff9d622e85ae134f7c0f087bbfbc7900dd0298a9ea10aa6e2ff73354ea"
+    },
+    {
+      "path": "native/delphi-qnx/build.sh",
+      "bytes": 4608,
+      "sha256": "f419ced9ae748f83d22bdaba327533d2009786cce15b6d5b460b105617d11db6"
+    },
+    {
+      "path": "native/delphi-qnx/host_test.sh",
+      "bytes": 4002,
+      "sha256": "155786f18b7241a0cd9adef0d72a8c1057a7b8b42f2c3927637cd98ebf1c167c"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_alt111_ingress.h",
+      "bytes": 3468,
+      "sha256": "5835aed9b0f3610f0bf204c075235ca3c2cf9c3094161067a9ed4499cbe598ce"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_altctl.h",
+      "bytes": 5520,
+      "sha256": "bfe367a6711a65d34eb370a2bca104551060fdf16332b74a7d735ce3ead1a992"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_ap.h",
+      "bytes": 18197,
+      "sha256": "16e0dd29cf2dd8e4e5eb90dd0d45e60be3cf4b93eef6c52b407b7548f770650e"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_boot.h",
+      "bytes": 8497,
+      "sha256": "0a0a8dc2a2527bc8d9af6d39ee1787c8b0ada5ee2d5e533069c15a458a3fe118"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_fcap.h",
+      "bytes": 2663,
+      "sha256": "8a2c2006b4ef2debf988a3b8c9d2a44d12b6126f248cb855afb2850b61d217d2"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_got_hook.h",
+      "bytes": 3041,
+      "sha256": "6821d509475813ce6073a51bc64d576ff409600a6b7254aa3144e976a7fa9a4e"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_guard.h",
+      "bytes": 7352,
+      "sha256": "4e418fb085da932531e1382c26cf4ac157359f83945dce17650259bd9dc24033"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_hook_mem.h",
+      "bytes": 1567,
+      "sha256": "101fb3eeef042db745c6551a08b0030be4a7389f29932ce2bab53d3ec1087481"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_info_schema.h",
+      "bytes": 4624,
+      "sha256": "7fc84b6653cbddfc66b647c6d856af77dfc0e1834c5943c296fdfb1aa2647ed6"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_qnx.h",
+      "bytes": 2015,
+      "sha256": "b920345938e38fc8034519cca67b909919b128cf1d1ab09c6d52d46683ea66cd"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_resolve.h",
+      "bytes": 1256,
+      "sha256": "fc28e644087e4343fcd409a60a33b99d3fe32fb7aab073ab604d9267fedb7e92"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_runtime_hook.h",
+      "bytes": 6100,
+      "sha256": "a2229eb7b7a447c12de2c3dfb092971df803eb986ec44e16a865d38a94db3dcf"
+    },
+    {
+      "path": "native/delphi-qnx/include/dcc_stage.h",
+      "bytes": 6632,
+      "sha256": "b297501ba672a2cde4ffeecc72ec5b18197adc395ef64877eb721fee07244c0d"
+    },
+    {
+      "path": "native/delphi-qnx/include/string.h",
+      "bytes": 295,
+      "sha256": "0eb08b3783860e7775dca63c7cd2617aa7b9d3db149e4368a6f4b58fd8babda6"
+    },
+    {
+      "path": "native/delphi-qnx/README.md",
+      "bytes": 1255,
+      "sha256": "28c036af2dd4014a198a3486f27f68a64d36b92fa6b4a33d644c619765108226"
+    },
+    {
+      "path": "native/delphi-qnx/src/aeabi.c",
+      "bytes": 552,
+      "sha256": "769571b9b01c6ee8e857568e30f3d2c22dcc39186e48e8fa61a8777d7bc26a0e"
+    },
+    {
+      "path": "native/delphi-qnx/src/airplay_hook.c",
+      "bytes": 67827,
+      "sha256": "814eadee148940c2596b7c48c21fba28379eb1264b027efcdb02151142e16471"
+    },
+    {
+      "path": "native/delphi-qnx/src/airplay_target.c",
+      "bytes": 6213,
+      "sha256": "ca521e9de9ee4cee655ef32c32ebb94279e596f237f2f03a3318eac035598ba8"
+    },
+    {
+      "path": "native/delphi-qnx/src/alt111_ingress.c",
+      "bytes": 9557,
+      "sha256": "e30580405b4751ccc71094aaab82cfaf54c65b5a44114193c9019ab7e4d7752b"
+    },
+    {
+      "path": "native/delphi-qnx/src/altctl.c",
+      "bytes": 4694,
+      "sha256": "852ba6e97a7fc2fbc6989c08ef226960b7bb3b3769d5d2d615e26126009d763a"
+    },
+    {
+      "path": "native/delphi-qnx/src/factory_capture.c",
+      "bytes": 20704,
+      "sha256": "d38aef5e3d167d5a2cecbf51deafcd59d3d5bb7b3e500d6d5ea239e54c518371"
+    },
+    {
+      "path": "native/delphi-qnx/src/got_hook.c",
+      "bytes": 3089,
+      "sha256": "e6727546bcc5b6ca62948f15b3ab68bd15a3701f4bf40b61587f46e53d207986"
+    },
+    {
+      "path": "native/delphi-qnx/src/info_schema.c",
+      "bytes": 9638,
+      "sha256": "d220c0b0e2a3940df7c127b1f36432e973683221887fb5c2851ad9d50cb85d60"
+    },
+    {
+      "path": "native/delphi-qnx/src/ipod_hook.c",
+      "bytes": 7165,
+      "sha256": "e813803825009bdc6f5f15e36a85514ddaf239600af00ab87a87254ffee21d14"
+    },
+    {
+      "path": "native/delphi-qnx/src/launch_hook.c",
+      "bytes": 3572,
+      "sha256": "cb2b00d83f731ac43c09f56768bfb5362932196c4e98b390ce9644fc7d3099bd"
+    },
+    {
+      "path": "native/delphi-qnx/src/relay.c",
+      "bytes": 4606,
+      "sha256": "bd23f8a56d1f4f8f77e49fcddbc0541208fc380781cbd8ff6d89cce32194275e"
+    },
+    {
+      "path": "native/delphi-qnx/src/rgi_only_main.c",
+      "bytes": 3131,
+      "sha256": "b1b686e67958ff666c86dab5ba1a86d17a4b93741a25bd970670737f14ffe734"
+    },
+    {
+      "path": "native/delphi-qnx/src/rgi_start.c",
+      "bytes": 7366,
+      "sha256": "1d25703341619f9786a9f663c65771a53dd4a825346480151e0ddb04851f8288"
+    },
+    {
+      "path": "native/delphi-qnx/src/runtime_hook.c",
+      "bytes": 5687,
+      "sha256": "c7ba8062e94d2e66ff0fffbeed484254e20293c7506ded71b995d1e1d7e89a78"
+    },
+    {
+      "path": "native/delphi-qnx/src/video_gate.c",
+      "bytes": 32147,
+      "sha256": "c9e4a50eb84ca125a28800b0dfda5368039e6a42823ca39e1f2119f0a94cce08"
+    },
+    {
+      "path": "native/delphi-qnx/stubs/libc_stub.c",
+      "bytes": 401,
+      "sha256": "e0b2b19bdc3e4344b8c5aac51fce97a58c085ffbe8e863ade9d34a73c064b080"
+    },
+    {
+      "path": "native/delphi-qnx/test/airplay_target_host.c",
+      "bytes": 6285,
+      "sha256": "09be439db002c167ea276737337067d3d6270fd35e25c20d2dd165002e2d58d1"
+    },
+    {
+      "path": "native/delphi-qnx/test/altctl_host.c",
+      "bytes": 13909,
+      "sha256": "68b2822d5f2caae3ef0a5b9563cca644536b55df06a7aaf7c897a62f3f42f791"
+    },
+    {
+      "path": "native/delphi-qnx/test/ap_host.c",
+      "bytes": 29156,
+      "sha256": "e70bbfc3988f8abe89027bfbf34d6c60343a340bbb3fdabff72ad6e7daeade68"
+    },
+    {
+      "path": "native/delphi-qnx/test/boot_host.c",
+      "bytes": 13709,
+      "sha256": "3c956543b0607cbee9d915767fc86ba90178d032b313479ea1c217778d51f893"
+    },
+    {
+      "path": "native/delphi-qnx/test/fcap_fuzz.c",
+      "bytes": 4471,
+      "sha256": "8aeee527c5ab161fbc1047915af45ea46ec0cdce72d4e6e57df4b053ddd15636"
+    },
+    {
+      "path": "native/delphi-qnx/test/fcap_host.c",
+      "bytes": 12729,
+      "sha256": "a55d8bc062668e3f7e3ce2855f0da01748d187b6f546cef819d6baff5d9805ae"
+    },
+    {
+      "path": "native/delphi-qnx/test/gate_host.c",
+      "bytes": 27761,
+      "sha256": "b44d7771d9cd2e3f0390def31bafdcf936e329848eb040a74f2e75b0c45db1d0"
+    },
+    {
+      "path": "native/delphi-qnx/test/guard_host.c",
+      "bytes": 5872,
+      "sha256": "8e7f716fb5b605761949e8ec2635579e154234b7abe153e6706beebb00708dc1"
+    },
+    {
+      "path": "native/delphi-qnx/test/hook_host.c",
+      "bytes": 22200,
+      "sha256": "d3a75f21823aa598eff4c4da439ee8340d3c7137ac759a91731af38e951f05fb"
+    },
+    {
+      "path": "native/delphi-qnx/test/info_schema_host.c",
+      "bytes": 15852,
+      "sha256": "7795e6f472d0ae1de5c2b80bbd034192ea9092ac9fb8d63a71cc20b13b86474d"
+    },
+    {
+      "path": "native/delphi-qnx/test/reject_guard_host.c",
+      "bytes": 5635,
+      "sha256": "693c433161ebf0eafe51f54874e6d11a4f4e19eb96fef290ba54569c30708c60"
+    },
+    {
+      "path": "native/delphi-qnx/test/rgi_start_host.c",
+      "bytes": 8250,
+      "sha256": "089e7cb46ba758d09b83cd5abaac22703e55d3ac57df93dec05bf0971b7c7962"
+    },
+    {
+      "path": "native/delphi-qnx/verify.sh",
+      "bytes": 3407,
+      "sha256": "7f9804df0a2003f20ed345839798c194755a4a4f516ce16665524449aaf68f16"
+    },
+    {
+      "path": "native/rgi/CMakeLists.txt",
+      "bytes": 2156,
+      "sha256": "9caffc33fee5c197a345aa5468bfe48cd05b655f2f30582d0d82e65dc04c2d49"
+    },
+    {
+      "path": "native/rgi/IDENTIFY.md",
+      "bytes": 757,
+      "sha256": "fd8863261a47a5228387e6cb5bfc4d84bc4be328a880718cfbfee91a2845f56b"
+    },
+    {
+      "path": "native/rgi/include/dcc_identify.h",
+      "bytes": 1692,
+      "sha256": "de2913993ec474bb6dd18ab71fbc755602c871d67a30e8411e293915259339fc"
+    },
+    {
+      "path": "native/rgi/include/dcc_log.h",
+      "bytes": 697,
+      "sha256": "4f0402850eb3ee543c95e11a9ee204fdca009ec4cb6c3154d0c69275dbc08165"
+    },
+    {
+      "path": "native/rgi/include/dcc_rgi_only.h",
+      "bytes": 913,
+      "sha256": "d1f250ae6c54935be8c4181e10f656c239302b79e27ee49fd2fc513b1c5ecfa4"
+    },
+    {
+      "path": "native/rgi/include/dcc_rgi.h",
+      "bytes": 2734,
+      "sha256": "fda5b1091551b793426d5c6efc847b7e165844225c5338b4b4418f5e934a7dac"
+    },
+    {
+      "path": "native/rgi/include/dcc_route.h",
+      "bytes": 1936,
+      "sha256": "46c5f86628df5883690d245e7644a16a3ef050b2c057c84e187a4e94caa297dc"
+    },
+    {
+      "path": "native/rgi/README.md",
+      "bytes": 876,
+      "sha256": "53f2565bb91b36a061c71809df27898467efc871ba7eb902691725669fc16ff4"
+    },
+    {
+      "path": "native/rgi/src/dcc_identify.c",
+      "bytes": 6580,
+      "sha256": "2236278a74fa44147b73f21d9beb132083424b4ccaeacfc8952b92ce8149ea78"
+    },
+    {
+      "path": "native/rgi/src/dcc_log.c",
+      "bytes": 1850,
+      "sha256": "25689a06a529aef4effd3235e93a64d4cc232aa95e7778a06f42ff554ac41be8"
+    },
+    {
+      "path": "native/rgi/src/dcc_rgi_only.c",
+      "bytes": 1383,
+      "sha256": "12713a2936d6bcf99eff16e63c4a29219a1ca29d67d41d416d50c94d27f68098"
+    },
+    {
+      "path": "native/rgi/src/dcc_rgi.c",
+      "bytes": 9585,
+      "sha256": "2b90a81f9bba1404c63dd8eaf0ac570cbe9aafdedc10df16d648cd08d96770d7"
+    },
+    {
+      "path": "native/rgi/src/dcc_route.c",
+      "bytes": 11252,
+      "sha256": "b98d7690843d843d211ad473ea96beef0d89eecc93d3ba82a9c89939ee877b1b"
+    },
+    {
+      "path": "native/rgi/tests/chain_test.c",
+      "bytes": 4370,
+      "sha256": "06d18a87b2497182f4519ff01e5017d77f03c8a7f8bc00bcf507a0c297caac7b"
+    },
+    {
+      "path": "native/rgi/tests/core_test.c",
+      "bytes": 8560,
+      "sha256": "ebb8e8e89795a650a730c0a4e79d01a67f094662a85d6b688fdb85d4454c7056"
+    },
+    {
+      "path": "native/rgi/tests/identify_test.c",
+      "bytes": 7826,
+      "sha256": "016029c0aa5e95ccdcce95e5ece77abf523d4edc03d50516625ff235d76f1c54"
+    },
+    {
+      "path": "native/rgi/tests/log_test.c",
+      "bytes": 1674,
+      "sha256": "03b5908df5dca26975840b94e6bf95dca3eadb2b8e54aa18958c1c8b983206e7"
+    },
+    {
+      "path": "native/rgi/tests/rgi_only_test.c",
+      "bytes": 2978,
+      "sha256": "e8285f487ef7c9ebf077fa492b507cb3443e5f49fca1ced9b0b43a7d6a35ad8b"
+    },
+    {
+      "path": "native/rgi/tests/robustness_test.c",
+      "bytes": 4152,
+      "sha256": "74bb3a1deb38383c5d7117545e373e89bea6a83bd97cd8a5ebf46aebebacb5fc"
+    },
+    {
+      "path": "native/rgi/tests/route_test.c",
+      "bytes": 3915,
+      "sha256": "7eb27d1e8f2d22e13738eb9f328939f371f46c2a60565fc7e0f9f36aac32c4ee"
+    },
+    {
+      "path": "native/video/CMakeLists.txt",
+      "bytes": 2081,
+      "sha256": "baa838a1160cdf10521ca18a1f6e6d9969c824bd1da9464e548e71a599f18a36"
+    },
+    {
+      "path": "native/video/include/dcc_arm32_hook.h",
+      "bytes": 1539,
+      "sha256": "eb00ad8d5b802349d641d9d6b7a2e6b42ad0a719c7eec2d2ff79993761665908"
+    },
+    {
+      "path": "native/video/include/dcc_avc.h",
+      "bytes": 1898,
+      "sha256": "648f63604588e29fcfe74b84438ca459b31ddede5c7cad3feeccca8fe44c034d"
+    },
+    {
+      "path": "native/video/include/dcc_screen_session.h",
+      "bytes": 2689,
+      "sha256": "48676098ea7d85190f1388961ee200872812194a5c6668e4232cebc5e5fe2025"
+    },
+    {
+      "path": "native/video/include/dcc_screen.h",
+      "bytes": 1558,
+      "sha256": "44512cffbb161d22255d5f305d0933fe8d5784bdd304173ea2b867a450e28bce"
+    },
+    {
+      "path": "native/video/include/dcc_ts.h",
+      "bytes": 973,
+      "sha256": "84d1b523d5f9dbd812b97528dc504e459898ddfc5344a02f749a305e113edfab"
+    },
+    {
+      "path": "native/video/include/dcc_tsconf.h",
+      "bytes": 7783,
+      "sha256": "9d6133c7e5c1cb54c46977b446797507ee5a0057fb3ff593285ab96c54f2521c"
+    },
+    {
+      "path": "native/video/include/dcc_tsf.h",
+      "bytes": 6618,
+      "sha256": "c1fecce3a1c087e707cced3f5a8b6382885b0831f45f61d69654979a5c615d59"
+    },
+    {
+      "path": "native/video/include/dcc_video_lifecycle.h",
+      "bytes": 992,
+      "sha256": "6b36e60e3faa3aaac1bbec3f2f4ade978b537217cd75c4b939848b09f645867b"
+    },
+    {
+      "path": "native/video/include/dcc_video_slot.h",
+      "bytes": 3181,
+      "sha256": "32c4445a0ea2b3db65748b8a0bc8601119157a74e36a23d28d758e7ee9cc09cd"
+    },
+    {
+      "path": "native/video/src/dcc_arm32_hook.c",
+      "bytes": 1349,
+      "sha256": "9b836d74f69d5aff0cd6c345640386cc1e42cd365b90e4c9a7829fcdaffc5b4c"
+    },
+    {
+      "path": "native/video/src/dcc_avc.c",
+      "bytes": 6879,
+      "sha256": "8707ba28c667e75134cfeca47c170af8fb2808f14f2ef4d54d1872da1a0175af"
+    },
+    {
+      "path": "native/video/src/dcc_screen_session.c",
+      "bytes": 5893,
+      "sha256": "1c99d662b41c27880056c307a08275fded206794e73294e0db229b3446c1b717"
+    },
+    {
+      "path": "native/video/src/dcc_screen.c",
+      "bytes": 3097,
+      "sha256": "23cc2d24c0bcce62e1123beb6d8e83dec014b6a296a639b1937a5011fb23f8b3"
+    },
+    {
+      "path": "native/video/src/dcc_ts.c",
+      "bytes": 5036,
+      "sha256": "e1b55968dbff33410a6583ff53679577e4aff4f3b433a1e9a25c4d0a38a8f954"
+    },
+    {
+      "path": "native/video/src/dcc_tsf.c",
+      "bytes": 12168,
+      "sha256": "f0b5292929db3178210ffb926c481033045a4382db7b9e4fa7a0f89987c59d65"
+    },
+    {
+      "path": "native/video/src/dcc_video_lifecycle.c",
+      "bytes": 1505,
+      "sha256": "119c222d21c043d13c1e41153aba0b44ca7f6445ba58f2e8c9a759bfe4b1ca4a"
+    },
+    {
+      "path": "native/video/src/dcc_video_slot.c",
+      "bytes": 2943,
+      "sha256": "8dce07412bce611e29c0c8b98ff313065b8e76739a7d298f286bc06e27372517"
+    },
+    {
+      "path": "native/video/tests/arm32_hook_test.c",
+      "bytes": 1237,
+      "sha256": "af6d5a8cae4d47d629af1030d3e71a83300b76cafa4f05012f112609e1b4362f"
+    },
+    {
+      "path": "native/video/tests/avc_test.c",
+      "bytes": 9265,
+      "sha256": "ff70fd87b25a6bbb6e3ac332c613be923bb83ac591078d6eff0ef8cfa2ff4063"
+    },
+    {
+      "path": "native/video/tests/conf_file_check.c",
+      "bytes": 1243,
+      "sha256": "dd4dc36078b84a2240780088d9068f398294284fd0d109c1a0471287fed62d80"
+    },
+    {
+      "path": "native/video/tests/lifecycle_test.c",
+      "bytes": 2151,
+      "sha256": "612ddb73599f6903d286dd246adfd84794e571338f022407bdbdabdb1e6d6f78"
+    },
+    {
+      "path": "native/video/tests/screen_session_test.c",
+      "bytes": 11043,
+      "sha256": "33f786b142283a9959e7b2132f64fa7cc732d9e199b95420f884c5de65875c99"
+    },
+    {
+      "path": "native/video/tests/screen_test.c",
+      "bytes": 1965,
+      "sha256": "71b6fe731ea9fdbd49769a7db9f0df4cb7a86f4e919661b2b5c13d1aa56fe560"
+    },
+    {
+      "path": "native/video/tests/slot_stress.c",
+      "bytes": 4254,
+      "sha256": "ae6f08e0441a223d40578674df5e70602bc9ef03067c3086d94b9320d7a5e4f4"
+    },
+    {
+      "path": "native/video/tests/slot_test.c",
+      "bytes": 7454,
+      "sha256": "e9d45c3b9236a8b81c7afb47e48089f947cb0e3af6ec8b425fc6b93608176c92"
+    },
+    {
+      "path": "native/video/tests/ts_test.c",
+      "bytes": 2125,
+      "sha256": "ecbf77de9e7a4d61b21e58509effff54453def468626af791c6136854c681cdd"
+    },
+    {
+      "path": "native/video/tests/tsconf_test.c",
+      "bytes": 6078,
+      "sha256": "28e37e6eba2812f07645281496174d4d6426779ec40cce2b82aca6ccd2ba4a1e"
+    },
+    {
+      "path": "native/video/tests/tsf_mux_tool.c",
+      "bytes": 4995,
+      "sha256": "3311a7844b8b4224128c35a4a5ab291bb6ba248f2a112b43a0880a5f38c11df7"
+    },
+    {
+      "path": "native/video/tests/tsf_test.c",
+      "bytes": 27132,
+      "sha256": "abf6a7fad3170afb1dee907ee8865d3971c92fca5d0e25fabbdfa16f3bc05058"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1164,
+      "sha256": "0134f5b06de817b59fe865c8a305b8d55bfc69fea51e47f9749d22ef65d4f796"
+    },
+    {
+      "path": "package.json",
+      "bytes": 616,
+      "sha256": "fcd686329ae7664eec1a500a787e1a3fbd082e18b790ffd12ddfb472109be8eb"
+    },
+    {
+      "path": "README.it.md",
+      "bytes": 2020,
+      "sha256": "06dda97698bdc0b2f8983db96240c60964edbcd4c9639c7441cde39b71abf421"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2497,
+      "sha256": "35c44de3d985d7cd548169f450cae4b23861593714d7033a879832559ff1d378"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1342,
+      "sha256": "b7d2d824ff6666896d04aff4531eede2f3f3bad2bfa40ab2962593d38882a742"
+    },
+    {
+      "path": "targets/MST2_EU_VW_P0879D.json",
+      "bytes": 7879,
+      "sha256": "7fcf0db0d88e621ec637705061eeae7b2c4be21707f37c77a69c0e15cb2956cc"
+    },
+    {
+      "path": "targets/RGI_ONLY_DEVELOPMENT.json",
+      "bytes": 969,
+      "sha256": "dc4f18cba54e93ee954f1dd021c609bf6069b6cf18d353b76364c7098a4ce314"
+    },
+    {
+      "path": "test/analyzer.test.cjs",
+      "bytes": 3374,
+      "sha256": "9b7df586a9b863d139cdf0822da9f9bf42c3cec7dafb38b747a1841177e2e53a"
+    },
+    {
+      "path": "test/build-iap2-config.test.cjs",
+      "bytes": 1246,
+      "sha256": "e215041f0581a6415bd97ad0f30ac967aa9929b4a87c3f4015cbc839c9ff1f70"
+    },
+    {
+      "path": "test/build-stage.test.cjs",
+      "bytes": 17460,
+      "sha256": "2667f2ee6cd5cdb2df3bb46e87ceca119222ea8c6ce7ce964159b7163726ccc0"
+    },
+    {
+      "path": "test/crc-neutral.test.cjs",
+      "bytes": 5735,
+      "sha256": "95b9a8ce45b156583a97056a4bc53784fdfbd7477fc375a85a0c22d15c8f0422"
+    },
+    {
+      "path": "test/diagnose.test.cjs",
+      "bytes": 46185,
+      "sha256": "08cbf9bc23bdd7d5d56ac9dde1a2c6c2ee9be28cd12cef0fe8fa05e2085c2e33"
+    },
+    {
+      "path": "test/h264probe.test.cjs",
+      "bytes": 14265,
+      "sha256": "57bf87bd08ea96f38256b5cb6a74256e8bf3a24c8f992bcc217b2d4300f074de"
+    },
+    {
+      "path": "test/offline-rgi/identify-readiness.template.c",
+      "bytes": 2823,
+      "sha256": "d699ebd4a8301b744b7f8f724989df81b0e2fe675dc91189de7e30c5df7bf931"
+    },
+    {
+      "path": "test/offline-rgi/README.md",
+      "bytes": 1620,
+      "sha256": "e14f1e64787a07459eb3d30785ce87be2a7de3d1dbb25ab27de500ad982af1be"
+    },
+    {
+      "path": "test/offline-rgi/relay-rearm.template.c",
+      "bytes": 1595,
+      "sha256": "362c66a9a30ef248eef69c77024c503c270d9a72b388b64392f2e1ee741e8fc3"
+    },
+    {
+      "path": "test/offline-rgi/rgi_only_process_test.c",
+      "bytes": 4461,
+      "sha256": "57a4928acc604e5b0ef3b4c16836bfb87f4c55b7f34f3c1a5bb441d256d2064f"
+    },
+    {
+      "path": "test/offline-rgi/RgiOnlyCheck.java",
+      "bytes": 3279,
+      "sha256": "1a2ec55ae7295eb6d55d27fcb74acb36afe4079076d56be1817c7579d281d829"
+    },
+    {
+      "path": "test/stage-patchers.test.cjs",
+      "bytes": 4190,
+      "sha256": "3baf93bc84c3c339aff0fabcf52f52f2ed63c60fc8cc8353b4df63c923c3899c"
+    },
+    {
+      "path": "test/verify-target.test.cjs",
+      "bytes": 1237,
+      "sha256": "0f42ba4735c7546eb03f2b3d07b27c9b2cfd6084652bf9cdfd2fc816627f1007"
+    },
+    {
+      "path": "THIRD_PARTY_LICENSES/MST2_NAR_MIT.txt",
+      "bytes": 1092,
+      "sha256": "1879de9082088bb747cda19a504928342a6bd01496d0c452b7c1d358a51c2405"
+    },
+    {
+      "path": "tools/analyze-firmware.cjs",
+      "bytes": 6736,
+      "sha256": "b5e912abc3da0ffe3850c556fd27277dc88082bd73a7e5cef2ef9fd402b1a330"
+    },
+    {
+      "path": "tools/build-iap2-config.cjs",
+      "bytes": 4150,
+      "sha256": "79f9b311802c110f50f2d87cdd97980f303847b64c454a1f81fa6515b3bcdc3f"
+    },
+    {
+      "path": "tools/build-stage.cjs",
+      "bytes": 13687,
+      "sha256": "c7f941d939834df6cb572dbd4ddbad07c594da4229166837b4052177d70f036e"
+    },
+    {
+      "path": "tools/check-rgi-identify.cjs",
+      "bytes": 1725,
+      "sha256": "51902ef1acda85cea2c8745577613ca63573101fc91853519b02affd33beb5a3"
+    },
+    {
+      "path": "tools/check-rgi-relay.cjs",
+      "bytes": 1675,
+      "sha256": "45b78bacdceaba8996e1836d0e2ae8e01559159b2732d27def8412fa60043c4a"
+    },
+    {
+      "path": "tools/crc-neutral.cjs",
+      "bytes": 8437,
+      "sha256": "b34b96bc4484c8f9276f5d59b951120665d1328991d5fa7470711560cd11f861"
+    },
+    {
+      "path": "tools/diagnose.cjs",
+      "bytes": 96148,
+      "sha256": "2be5248255b3e5db2507805c259ef2977d9401af94ae684652778cb3e8d0e80e"
+    },
+    {
+      "path": "tools/docker/Dockerfile",
+      "bytes": 413,
+      "sha256": "58a009154d253960481bce4c9118fd0cc3f9c0004c8c111185c32d050945927e"
+    },
+    {
+      "path": "tools/h264probe.cjs",
+      "bytes": 13174,
+      "sha256": "f43e0530a8c487ee1938e2b408532e517aec3f2640cd9951aa2b83492d71b104"
+    },
+    {
+      "path": "tools/make-target.cjs",
+      "bytes": 7604,
+      "sha256": "c7bdb592894111ecb686d291ad0c7b262d662f2800baf41388f65e8ecd1702c0"
+    },
+    {
+      "path": "tools/rehearse-install.sh",
+      "bytes": 21242,
+      "sha256": "7ca7c7b838357492222edbf2b77f00aaba3f01c57480e804cb7852aca753edee"
+    },
+    {
+      "path": "tools/verify-static-bindings.cjs",
+      "bytes": 6701,
+      "sha256": "34aadf34d8bbf40655a106988086143d5ad4c028dc022991c4c93af89beda9c1"
+    },
+    {
+      "path": "tools/verify-target.cjs",
+      "bytes": 2001,
+      "sha256": "6b6a0c0a2297fec5b7e47c97d3cf8820ae4125543771307ca42308ffcda5c1d2"
+    }
+  ]
+}

@@ -1,9 +1,19 @@
-# 0.1.0-experimental
+# v1.0-rc.1 — RGI-only experimental source candidate
 
-First experimental source release of the offline C99 RGI core and Identify transformer, alongside the existing firmware analyzer and static research.
+Source revision of Delphi CarPlay Cluster Bridge, incorporating the reviewed Beta 18-derived components and the local RGI fixes.
 
-The code can prepare and validate protocol buffers on a PC. It does not yet connect to the live Delphi sender/receiver or forward guidance to the vehicle cluster. No firmware, proprietary library, installer or radio binary is included. All protocol fixtures are synthetic; no successful iPhone/Delphi negotiation is claimed.
+## Verified locally
 
-Identify construction tests cover the nine-field RGI component, advertised message directions, preservation of other TLVs, missing/partial lists, idempotence, conflicts and atomic rejection. Core tests cover framing, fields, malformed input, sessions, disconnect and expiry. Both suites include structured mutations; the core also includes 20,000 deterministic malformed-input mutations.
+- Seven native C RGI test programs pass.
+- 10,034 controller checks, 26 process checks with fake OS/client, 24 settings/reader checks and 6 relay-rearm checks pass.
+- Existing 1,705 chain, 107 robustness, 18 Identify and HMI freshness checks remain documented.
+- Node suite: 102 passed, 1 skipped, 0 failed.
+- The isolated HMI source subset compiles with Java 1.3 source/target against classes reconstructed from the supplied P0879D firmware; legacy video reader/map ownership components are excluded.
 
-Next milestones: native Identify binding, real RGI receive adapter, then HMI/BAP integration and ownership arbitration. Hardware validation is a separate step.
+## Not complete
+
+The visible MIB / App-Connect settings binding, native ARM/QNX SDK build/load and process-launch integration, and real iPhone/NavBAP bench validation are still required. The setting is default OFF. This is not a working-on-vehicle or stable release claim.
+
+No firmware, vendor classes, installer package or compiled payload is supplied. Legacy installer/build-stage/video code is retained only as upstream reference and does not support this profile. Use GitHub's **pre-release** option for tag `v1.0-rc.1`.
+
+See [NOTICE](NOTICE) for preserved attribution and [docs/validation](docs/validation) for scoped results.
