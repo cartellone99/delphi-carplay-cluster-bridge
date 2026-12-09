@@ -7,7 +7,11 @@ static void w16(uint8_t *b,unsigned n){b[0]=(uint8_t)(n>>8);b[1]=(uint8_t)n;}
 static unsigned r16(const uint8_t *b){return ((unsigned)b[0]<<8)|b[1];}
 static void add(uint8_t *b,size_t *n,unsigned id,const void *v,size_t len){w16(b+*n,(unsigned)len+4);w16(b+*n+2,id);if(len)memcpy(b+*n+4,v,len);*n+=len+4;}
 static const uint8_t *find(const uint8_t *b,size_t n,unsigned id,size_t *len){size_t p=6;while(p<n){unsigned size=r16(b+p);CHECK(size>=4&&size<=n-p);if(r16(b+p+2)==id){*len=size-4;return b+p+4;}p+=size;}return NULL;}
-static int list_has(const uint8_t *v,size_t n,unsigned id){size_t p;for(p=0;p<n;p+=2)if(r16(v+p)==id)return 1;return 0;}
+static int list_has(const uint8_t *v,size_t n,unsigned id){
+    size_t p;
+    for(p=0;p<n;p+=2)if(r16(v+p)==id)return 1;
+    return 0;
+}
 static DccIdentifyProfile profile(void){DccIdentifyProfile p={0x2222,"Delphi RGI",10,63,62,61,60,6,59,6};return p;}
 static size_t fixture(uint8_t *b){
     size_t n=6,k=0;uint8_t tx[]={0x50,0,0x50,2},rx[]={0x50,1},opaque[]={0xff,0,0x40,0x40},inner[16],id[]={0,8};
@@ -55,7 +59,9 @@ static void test_errors(void){
     n=fixture(in);in[n++]=0;w16(in+2,(unsigned)n);rejected(in,n,&p,2048,DCC_TLV);
     n=fixture(in);k=0;add(nested,&k,0,zero_id,2);add(in,&n,0x1e,nested,k);w16(in+2,(unsigned)n);rejected(in,n,&p,2048,DCC_CONFLICT);
     n=fixture(in);w16(in+4,0x5201);rejected(in,n,&p,2048,DCC_UNSUPPORTED);
-    n=6;in[0]=in[1]=0x40;w16(in+4,0x1d01);for(k=0;k<64;k++)w16(ids+k*2,(unsigned)k);add(in,&n,6,ids,128);w16(in+2,(unsigned)n);rejected(in,n,&p,2048,DCC_LIMIT);
+    n=6;in[0]=in[1]=0x40;w16(in+4,0x1d01);
+    for(k=0;k<64;k++)w16(ids+k*2,(unsigned)k);
+    add(in,&n,6,ids,128);w16(in+2,(unsigned)n);rejected(in,n,&p,2048,DCC_LIMIT);
     n=fixture(in);{DccIdentifyChanges c;len=0;CHECK(dcc_identify_prepare(in,n,&p,in,sizeof(in),&len,&c)==DCC_ARGUMENT);}
     puts("PASS atomic rejection: conflicts, duplicates, malformed TLVs, odd lists, capacity, UTF-8 and overlapping buffers");
 }
@@ -73,6 +79,18 @@ static void test_missing_and_edges(void){
     rejected(in,sizeof(in),&p,sizeof(out),DCC_LIMIT);
     puts("PASS missing/partial message lists, no duplicate new IDs, original order preserved; frame-size overflow refused");
 }
+static void test_component_payload(void){
+    uint8_t out[128],copy[128];size_t used=99,len=0;DccIdentifyProfile p=profile();
+    memset(out,0xa5,sizeof(out));
+    CHECK(dcc_identify_component_payload(&p,out,sizeof(out),&used)==DCC_OK);
+    CHECK(used==63&&r16(out)==6&&r16(out+2)==0&&r16(out+4)==0x2222);
+    CHECK(r16(out+6)==15&&r16(out+8)==1&&!memcmp(out+10,"Delphi RGI\0",11));
+    memcpy(copy,out,sizeof(out));used=99;
+    CHECK(dcc_identify_component_payload(&p,out,62,&used)==DCC_LIMIT&&used==99&&!memcmp(out,copy,sizeof(out)));
+    p.lane_slots=0;len=used;
+    CHECK(dcc_identify_component_payload(&p,out,sizeof(out),&used)==DCC_ARGUMENT&&used==len&&!memcmp(out,copy,sizeof(out)));
+    puts("PASS Delphi packet_addparam_blob component payload and atomic bounds");
+}
 static void test_mutations(void){
     uint8_t base[1024],in[1024],out[2048],old[2048];DccIdentifyProfile p=profile();size_t n=fixture(base),i,k,used;DccIdentifyChanges c;
     for(i=0;i<n;i++)for(k=0;k<8;k++){
@@ -82,4 +100,4 @@ static void test_mutations(void){
     }
     puts("PASS all single-bit mutations of synthetic Identify fixture: bounded output and atomic failure");
 }
-int main(void){test_happy();test_errors();test_missing_and_edges();test_mutations();puts("IDENTIFY TESTS PASSED (buffer-only; no phone negotiation tested)");return 0;}
+int main(void){test_happy();test_errors();test_missing_and_edges();test_component_payload();test_mutations();puts("IDENTIFY TESTS PASSED (buffer-only; no phone negotiation tested)");return 0;}
