@@ -1,7 +1,7 @@
 #ifndef DCC_IDENTIFY_H
 #define DCC_IDENTIFY_H
 #include "dcc_rgi.h"
-/* Explicit experimental capabilities. These are not auto-detected hardware
+/* Explicit receiver capabilities. These are not auto-detected hardware
  * capabilities: the caller must not advertise storage its adapter cannot supply. */
 typedef struct {
     uint16_t component_id;
@@ -24,4 +24,10 @@ typedef struct {
 DccResult dcc_identify_prepare(const uint8_t *input, size_t input_bytes,
     const DccIdentifyProfile *, uint8_t *output, size_t output_capacity,
     size_t *written, DccIdentifyChanges *changes);
+
+/* Build only the nested payload of Identification parameter 0x001E. This is
+ * the form expected by Delphi's packet_addparam_blob helper. Output and
+ * written remain unchanged on failure. */
+DccResult dcc_identify_component_payload(const DccIdentifyProfile *,
+    uint8_t *output, size_t output_capacity, size_t *written);
 #endif

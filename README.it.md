@@ -1,59 +1,32 @@
 # Delphi CarPlay Cluster Bridge
 
-Progetto aperto di ricerca per portare indicazioni CarPlay e, sui quadri compatibili, mappe CarPlay sulle unità MIB2 Delphi. Primo firmware studiato offline: `MST2_EU_VW_P0879D`.
+## v1.0-rc.1 — candidato sperimentale, solo sorgenti
 
-**Non è ancora una patch funzionante sulla radio.** Include documentazione, analizzatore offline e un nucleo C99 per decodifica RGI e preparazione Identify. Non include installer, ricevitore Delphi operativo o un ponte video.
+**Non è una versione installabile né validata sulla radio.** Questa revisione riguarda le indicazioni RGI: frecce, distanza, strada e corsie. La mappa nel cockpit è rimandata.
 
-## Versione 0.1.0 sperimentale
+Il profilo RGI indipendente comprende un mittente iAP2 autonomo, un lettore HMI separato e il salvataggio della scelta ON/OFF. Parte spento. **La voce visibile nelle impostazioni MIB / App-Connect non è ancora collegata alla schermata e all'evento HMI.**
 
-Primo rilascio del [codice C e dei test](native/rgi/README.md): decoder, gestione delle sessioni e preparazione in memoria del componente Identify RGI. Il collegamento al mittente originale Delphi e l'accettazione dell'iPhone restano da verificare. Le capacità dichiarate nei test sono sintetiche, non capacità hardware certificate.
+Sono corretti i problemi riprodotti su destinatari multipli, corsie raggruppate, testo UTF-8 lungo, riconnessioni e indicazioni scadute. Il profilo HMI separato è stato compilato contro le classi ricostruite dal firmware locale P0879D. Queste prove non equivalgono a un test di funzionamento su QNX, iPhone e quadro strumenti.
 
-## Aggiornamento 0.0.4
+### Test sul computer
 
-Ricostruiti offline i builder Identify, la gestione destinazioni e il dispatcher controllo iAP2. Nel ramo ricostruito i messaggi RGI in ingresso non hanno un gestore dedicato. Trovati anche l'estensione delle liste dei messaggi dichiarati e il collegamento client/driver per l'invio grezzo: sono candidati di sviluppo, non un ricevitore già operativo.
-
-[Rapporto iAP2](docs/research/2026-10-30-iap2.it.md) · [Evidenze iAP2](docs/research/evidenze_iap2_delphi.json)
-
-## Risultati della 0.0.3
-
-La nuova versione integra i risultati dell'analisi statica: individuato un candidato per l'uscita delle indicazioni HMI/BAP, esaminate le interfacce Java CarPlay e rilevato un limite nella gestione dello stream video aggiuntivo. Include anche il confronto dei componenti rilevanti con P0891D.
-
-L'ingresso reale degli eventi RGI resta da identificare. **Non è ancora una versione installabile sulla radio**; il codice dell'analizzatore offline è invariato.
-
-[Rapporto completo](docs/research/2026-10-30-delphi-carplay.it.md) · [Evidenze tecniche](docs/research/evidenze_carplay_delphi.json) · [Novità delle versioni](CHANGELOG.md)
-
-## Due obiettivi distinti
-
-1. Frecce, distanze e altre indicazioni disponibili su quadri analogici o VC che le supportano.
-2. Mappa CarPlay su VC con capacità video verificata.
-
-Supporto indicazioni e supporto mappe vanno verificati separatamente per ciascun quadro. MOST e presenza di uno schermo digitale non bastano a dimostrarli.
-
-## NavIgnore / NavActiveIgnore
-
-Per il percorso progettato che mantiene attiva la navigazione nativa insieme a CarPlay, prevediamo come prerequisito **una patch NavIgnore compatibile con il firmware Delphi, oppure una gestione equivalente dell'esclusione tra le due navigazioni**. La necessità della patch specifica e la sua convivenza con il futuro bridge RGI/video sono ancora da validare: non è un requisito universale già dimostrato. L'analizzatore offline non richiede alcuna patch sulla radio.
-
-NavIgnore da sola non trasferisce indicazioni RGI o mappe CarPlay al quadro.
-
-**Crediti:** il contributo originale NavActiveIgnore nel progetto MIB2 High è di **Andrew Leech (`andrewleech` / `alelec`)**, documentato nella [PR originale #189](https://github.com/jilleb/mib2-toolbox/pull/189) e nel [progetto mib2-lsd-patching](https://gitlab.com/alelec/mib2-lsd-patching). Le segnalazioni Delphi citano l'ambiente **Congo & Duke**, ma l'autore dell'esatto adattamento installato va confermato: non attribuiamo automaticamente il port Delphi all'autore originale.
-
-Vedi [requisiti, compatibilità e fonti](docs/navignore.md). Questa versione non distribuisce né installa la patch.
-
-## Primo strumento
-
-Con Node.js 22 o successivo, senza dipendenze:
+Con Node 22 o successivo:
 
 ```sh
-node --test
-node tools/analyze-firmware.cjs /percorso/EXTBIN_APPS.bin local/rapporto.json
+npm test
+cmake -S native/rgi -B build/rgi
+cmake --build build/rgi
+ctest --test-dir build/rgi --output-on-failure
 ```
 
-Creare prima la cartella di destinazione. Il rapporto non deve esistere già. Il programma legge GZIP/TAR, controlla le intestazioni TAR, calcola hash e cerca indizi nei componenti selezionati senza estrarli o eseguirli. I limiti e i formati supportati sono descritti nel [README inglese](README.md).
+Il progetto CMake comprende sette programmi di test RGI. Altri controlli riproducibili sono descritti in [test/offline-rgi](test/offline-rgi/README.md).
 
-Nel P0879D abbiamo osservato servizi CarPlay, Cluster e MOST e componenti video H.264. Sono evidenze statiche: non dimostrano che RGI o un secondo schermo CarPlay siano già disponibili.
+### Stato della distribuzione
 
-## Collaborazione
+Prima di un rilascio operativo servono il menu MIB visibile, la build ARM/QNX verificata, l'integrazione del lancio del nuovo processo e prove al banco con messaggi reali dell'iPhone, inclusi on/off, riconnessioni, errori e ripristino.
 
-Cerchiamo contributi su QNX/ARM, CarPlay, HMI/DSI Delphi, guida del cluster e video MOST. Vedi [attività iniziali](docs/roadmap.md), [architettura](docs/architecture.md) e [regole per contribuire](CONTRIBUTING.md).
+Le cartelle e gli strumenti legacy relativi a installer/video sono conservati come riferimento upstream. **Non supportano questo profilo RGI-only e non costituiscono una procedura d'installazione.** Non utilizzare il vecchio installer per questo candidato.
 
-Condividere codice originale, documentazione e campioni sintetici. Mantenere locali firmware, librerie proprietarie, chiavi, VIN e log grezzi. Nessuna installazione sulla radio è prevista in questa fase.
+Lo ZIP non contiene firmware, classi proprietarie, chiavi o binari da caricare sulla radio. Attribuzioni e licenze MIT sono conservate in [NOTICE](NOTICE) e [LICENSE](LICENSE).
+
+[Note di rilascio](RELEASE_NOTES.md) · [Profilo e limiti](docs/RGI_ONLY.md) · [Risultati verificati](docs/validation/summary.json)

@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Bundle-Activator: mst2.eu.cluster.RgiOnlyActivator
+Bundle-Name: Delphi RGI Only Cluster Bridge (development)
+Bundle-SymbolicName: delphi.rgi.only.cluster
+Bundle-Version: 1.0.0.rc1
+

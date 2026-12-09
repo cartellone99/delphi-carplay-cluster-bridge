@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-09",
+  "candidate": "v1.0-rc.1",
+  "environment": "Windows host; TinyCC 0.9.27; ECJ 4.6.1 / Java 8; Node",
+  "exactPackagedSourcesChecked": true,
+  "cRgiTestPrograms": 7,
+  "cRgiAllPassed": true,
+  "node": {
+    "tests": 103,
+    "passed": 102,
+    "skipped": 1,
+    "failed": 0
+  },
+  "settingsReader": {
+    "checks": 24,
+    "failures": 0
+  },
+  "standaloneProcessWithFakeOS": {
+    "checks": 26,
+    "failures": 0
+  },
+  "identify": {
+    "checks": 18,
+    "failures": 0
+  },
+  "relayRearm": {
+    "checks": 6,
+    "failures": 0
+  },
+  "githubActionsExecuted": false,
+  "qnxSdkBuildExecuted": false,
+  "visibleMenuIntegrated": false,
+  "hardwareValidated": false
+}

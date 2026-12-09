@@ -1,18 +1,33 @@
-name: Offline tests
+name: RGI offline source checks
 on: [push, pull_request]
-
 permissions:
   contents: read
-
 jobs:
-  test:
+  offline:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test
-      - run: cmake -S native/rgi -B build/rgi -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=clang
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+      - run: npm test
+      - run: cmake -S native/rgi -B build/rgi -DCMAKE_BUILD_TYPE=Release
       - run: cmake --build build/rgi
       - run: ctest --test-dir build/rgi --output-on-failure
+      - name: Identify and relay callback checks
+        run: |
+          node tools/check-rgi-identify.cjs gcc build/identify-check
+          node tools/check-rgi-relay.cjs gcc build/relay-check
+      - name: Standalone process with fake OS/client
+        run: |
+          gcc -Inative/rgi/include -Inative/delphi-qnx/include test/offline-rgi/rgi_only_process_test.c native/rgi/src/dcc_rgi_only.c -o build/rgi-process-check
+          build/rgi-process-check
+      - name: Settings and RGI-only reader (host model)
+        run: |
+          mkdir -p build/hmi-settings build/hmi-settings-data
+          javac -source 1.3 -target 1.3 -nowarn -d build/hmi-settings test/offline-rgi/RgiOnlyCheck.java hmi/src/mst2/eu/cluster/RgiSettings.java hmi/src/mst2/eu/cluster/RgiOnlyStateReader.java hmi/src/mst2/eu/cluster/Snapshot.java hmi/src/mst2/eu/cluster/LaneData.java hmi/test/de/vw/mib/asl/api/navbap/INavLaneGuidanceDataNavBap.java
+          java -cp build/hmi-settings mst2.eu.cluster.RgiOnlyCheck build/hmi-settings-data

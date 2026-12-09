@@ -1,9 +1,18 @@
 {
   "name": "delphi-carplay-cluster-bridge",
-  "version": "0.1.0-experimental",
+  "version": "1.0.0-rc.1",
   "private": true,
-  "description": "Offline research tools for a proposed Delphi CarPlay cluster bridge",
+  "description": "Experimental Delphi P0879D RGI-only source candidate with persistent settings backend and offline regression tests",
   "license": "MIT",
-  "engines": { "node": ">=22" },
-  "scripts": { "test": "node --test", "analyze": "node tools/analyze-firmware.cjs" }
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "analyze": "node tools/analyze-firmware.cjs",
+    "verify-target": "node tools/verify-target.cjs",
+    "build-iap2-config": "node tools/build-iap2-config.cjs",
+    "check-rgi-identify": "node tools/check-rgi-identify.cjs",
+    "check-rgi-relay": "node tools/check-rgi-relay.cjs"
+  }
 }

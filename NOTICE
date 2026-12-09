@@ -1,0 +1,21 @@
+Delphi CarPlay Cluster Bridge — v1.0-rc.1 source candidate
+
+Original project: https://github.com/cartellone99/delphi-carplay-cluster-bridge
+Original MIT copyright: Delphi CarPlay Cluster Bridge contributors (2026).
+
+This revision incorporates source from the supplied mst2d-carplay-aid Beta 18
+archive (https://github.com/Matze89x/mst2d-carplay-aid), including its upstream
+MST2 NAR CarPlay Maps notices. It is not a claim that all included source was
+authored by the original Delphi CarPlay Cluster Bridge project.
+
+The full upstream MIT notice is retained in
+THIRD_PARTY_LICENSES/MST2_NAR_MIT.txt. The supplied upstream NOTICE is preserved
+in docs/upstream/NOTICE.beta18, including its attribution to the original
+delphi-carplay-cluster-bridge revision 9cb69de40fc994213cc28a0872e208d6e7d54c65.
+
+The local RGI-only profile, settings controller, regression fixes and tests were
+added during this review. Their offline validation does not establish hardware
+compatibility or readiness for installation.
+
+No vendor firmware, extracted vendor classes, keys or vehicle identifiers are
+distributed. Volkswagen, Apple, CarPlay and other marks belong to their owners.

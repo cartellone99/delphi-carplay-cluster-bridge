@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "delphi-0879d-rgi-only-development",
+  "firmwareTarget": "MST2_EU_VW_P0879D.json",
+  "distributionReady": false,
+  "defaultEnabled": false,
+  "setting": {
+    "label": "Indicazioni CarPlay nel quadro",
+    "location": "MIB / App-Connect settings",
+    "path": "/persistence/mst2-eu-rgi-enabled",
+    "onBytes": "1\n",
+    "offBytes": "0\n",
+    "invalidOrMissing": "off",
+    "controller": "mst2.eu.cluster.RgiSettingsMenu",
+    "visibleMenuBindingImplemented": false
+  },
+  "nativeArtifacts": [
+    "libmst2_eu_ipod.so",
+    "libmst2_eu_launch.so",
+    "mst2-rgi-only-sender"
+  ],
+  "hmiActivator": "mst2.eu.cluster.RgiOnlyActivator",
+  "exclusiveWithLegacyVideoProfile": true,
+  "excludedArtifacts": [
+    "libmst2_eu_airplay.so",
+    "libmst2_eu_airplay_runtime.so",
+    "libmst2_eu_video_gate.so"
+  ],
+  "installerImplemented": false,
+  "armQnxBuildVerified": false,
+  "hardwareValidated": false,
+  "releaseCandidate": "v1.0-rc.1"
+}
